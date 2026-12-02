@@ -25,7 +25,10 @@ This is a perfect place to:
 3. Add:
    - `main.py`
    - `README.md` (with short description)
-4. **Open a Pull Request** and mention @Muawiya-contact for code review. — that's it!
+4. **Open a Pull Request** for review — that's it!
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) first for the folder format, required
+files, beginner scope, and the current licensing status.
 
 ---
 
@@ -52,6 +55,9 @@ This is a perfect place to:
 - No advanced or external APIs (keep it simple)
 - Be respectful in Pull Requests
 - Have fun and share your knowledge 🙌
+
+This challenge is in progress: it contains submitted learning exercises and is
+not a completed set of exactly 30 projects.
 
 ---
 
