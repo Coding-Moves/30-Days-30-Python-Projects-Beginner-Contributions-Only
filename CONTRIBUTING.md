@@ -23,6 +23,10 @@ Day-08-Project-Name/
 - Your code should be **original** (not just copy-paste from YouTube)
 - Keep it **simple and readable**
 - You can add comments in your code for explanation (optional)
+- Include a `README.md` with: what the project does, prerequisites, how to run
+  it, a sample input/output where useful, and what a beginner can learn.
+- Use a new `Day-NN-Project-Name/` directory and do not overwrite another
+  contributor's project without discussing the change first.
 
 ---
 
@@ -31,19 +35,26 @@ Day-08-Project-Name/
 - Use `input()`, `print()`, `if`, `while`, `functions`, etc.
 - Avoid complex libraries or external packages (except standard ones like `random`, `time`, etc.)
 - Test your code before submitting!
+- Keep the project dependency-light. If you add a dependency, state its install
+  command and why it is needed in that project's README.
 
 ---
-#### 📄 `LICENSE` 
+## Licensing and reuse
 
-Use MIT License for open-source collaboration:
+This repository does **not** currently publish a license covering community
+submissions. Do not assume that a public contribution can be reused,
+redistributed, or relicensed. Submit only code you are allowed to share.
 
-```plaintext
-MIT License
+Before the repository adopts a license, maintainers must decide the future
+contribution terms and obtain any required consent from existing contributors.
+That decision is intentionally not made by this pull request.
 
-Copyright (c) 2025 Muawiya
+## Before opening your pull request
 
-Permission is hereby granted, free of charge, to any person obtaining a copy...
-```
+- run `python main.py` (or the command documented by your project) and check
+  the expected behaviour;
+- confirm your folder name, source file, and README are present;
+- keep the pull request focused on one beginner project or one small fix.
 ## 🧡 Thank You
 
 By contributing, you're helping other beginners learn from your code.  
